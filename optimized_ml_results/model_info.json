@@ -1,0 +1,7 @@
+{
+    "model_name": "LightGBM",
+    "training_date": "2026-02-19 09:49:54",
+    "n_features": 107,
+    "n_training_samples": 12000,
+    "n_test_samples": 3000
+}

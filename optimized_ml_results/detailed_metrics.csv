@@ -1,0 +1,2 @@
+Model,Accuracy,Precision,Recall,F1_Score,ROC_AUC,KS_Statistic,Gini_Coefficient,True_Positives,True_Negatives,False_Positives,False_Negatives
+LightGBM,1.0,1.0,1.0,1.0,1.0,1.0,1.0,2810,190,0,0
